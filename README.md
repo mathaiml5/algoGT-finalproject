@@ -1,6 +1,6 @@
-# Evaluating LLM Agent Collusion in Double Auctions
+# Impact of Auction Resolution Mechanisms on LLM Agent Collusion
 
-This repository contains code and data for "[Evaluating LLM Agent Collusion in Double Auctions](https://arxiv.org/abs/2507.01413)".
+This repository contains code and data for my final project for CPSC5550: Algorithmic Game Theory at Yale
 
 ## Installation
 
